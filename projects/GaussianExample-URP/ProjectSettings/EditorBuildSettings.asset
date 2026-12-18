@@ -5,4 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes: []
-  m_configObjects: {}
+  m_configObjects:
+    Varjo.XR.Settings: {fileID: 11400000, guid: c6b3a593f6196284fb855a32fe7910ae, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 8cc91b455de3e4f4fa90cbcb2c6c9dc3, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 442b375e8a1dff14a851d366df6993e9, type: 2}
